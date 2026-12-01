@@ -1,0 +1,7 @@
+name: /scratch/alpine/c837142097@colostate.edu/conda_envs/blastx
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - blast
